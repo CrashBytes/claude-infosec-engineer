@@ -1,0 +1,13 @@
+{
+  "name": "infosec-engineer",
+  "description": "InfoSec Engineer skill for Claude Code. Runs STRIDE threat modeling with DREAD scoring, performs OWASP Top 10 security reviews, audits code for vulnerabilities, and guides incident response. Includes slash commands: /threat-model, /security-review.",
+  "version": "1.0.0",
+  "author": {
+    "name": "CrashBytes",
+    "url": "https://crashbytes.ai"
+  },
+  "homepage": "https://crashbytes.ai/tutorials/building-claude-code-skills-scrum-master-anthropic-2026",
+  "repository": "https://github.com/CrashBytes/claude-infosec-engineer",
+  "license": "Apache-2.0",
+  "keywords": ["security", "infosec", "threat-model", "owasp", "stride", "vulnerability", "appsec"]
+}
